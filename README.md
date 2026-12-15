@@ -1,5 +1,7 @@
 # ДЗ 7. Потоковая обработка Java-вакансий
 
+[Открытый репозиторий проекта](https://github.com/tayamaken/vacancy-streaming)
+
 Потоковый конвейер **Silver Iceberg → Kafka → regex Decision Service → Kafka → Iceberg**.
 Использован собственный Java-сегмент из ДЗ 6 и тот же SQLite-каталог `lake`.
 Вариант regex прямо разрешён заданием; искусственная задержка — **1,5 секунды на вакансию**.
