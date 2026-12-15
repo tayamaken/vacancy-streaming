@@ -1,0 +1,5 @@
+
+GROUP                         TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision-20261215T180522Z vacancies       0          150             150             0               -               -               -
+
+Consumer group 'hw7-decision-20261215T180522Z' has no active members.

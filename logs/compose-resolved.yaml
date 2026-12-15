@@ -1,0 +1,173 @@
+name: de-hw7-streaming
+services:
+  decision:
+    profiles:
+      - lab
+    build:
+      context: D:\ITMO\DataEng\vacancy-streaming
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: de-hw6-iceberg:1
+    command:
+      - -m
+      - streamlab.app
+      - decision
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    image: de-hw7-streaming:1
+    mem_limit: "805306368"
+    networks:
+      default: null
+    volumes:
+      - type: bind
+        source: D:\ITMO\DataEng\vacancy-streaming
+        target: /work
+        bind: {}
+      - type: bind
+        source: D:\ITMO\DataEng\iceberg-salary-lakehouse
+        target: /app
+        bind: {}
+    working_dir: /work
+  kafka:
+    environment:
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: "0"
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx512m
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_NODE_ID: "1"
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: "1"
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: "1"
+    hostname: kafka
+    healthcheck:
+      test:
+        - CMD
+        - kafka-topics
+        - --bootstrap-server
+        - kafka:9092
+        - --list
+      timeout: 10s
+      interval: 5s
+      retries: 30
+    image: confluentinc/cp-kafka:7.6.1
+    mem_limit: "1073741824"
+    networks:
+      default: null
+    volumes:
+      - type: volume
+        source: kafka-data
+        target: /var/lib/kafka/data
+        volume: {}
+  producer:
+    profiles:
+      - lab
+    build:
+      context: D:\ITMO\DataEng\vacancy-streaming
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: de-hw6-iceberg:1
+    command:
+      - -m
+      - streamlab.app
+      - producer
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    image: de-hw7-streaming:1
+    mem_limit: "805306368"
+    networks:
+      default: null
+    volumes:
+      - type: bind
+        source: D:\ITMO\DataEng\vacancy-streaming
+        target: /work
+        bind: {}
+      - type: bind
+        source: D:\ITMO\DataEng\iceberg-salary-lakehouse
+        target: /app
+        bind: {}
+    working_dir: /work
+  sink:
+    profiles:
+      - lab
+    build:
+      context: D:\ITMO\DataEng\vacancy-streaming
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: de-hw6-iceberg:1
+    command:
+      - -m
+      - streamlab.app
+      - sink
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    image: de-hw7-streaming:1
+    mem_limit: "805306368"
+    networks:
+      default: null
+    volumes:
+      - type: bind
+        source: D:\ITMO\DataEng\vacancy-streaming
+        target: /work
+        bind: {}
+      - type: bind
+        source: D:\ITMO\DataEng\iceberg-salary-lakehouse
+        target: /app
+        bind: {}
+    working_dir: /work
+  tools:
+    profiles:
+      - lab
+    build:
+      context: D:\ITMO\DataEng\vacancy-streaming
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: de-hw6-iceberg:1
+    command:
+      - -m
+      - streamlab.app
+      - --help
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    image: de-hw7-streaming:1
+    mem_limit: "805306368"
+    networks:
+      default: null
+    volumes:
+      - type: bind
+        source: D:\ITMO\DataEng\vacancy-streaming
+        target: /work
+        bind: {}
+      - type: bind
+        source: D:\ITMO\DataEng\iceberg-salary-lakehouse
+        target: /app
+        bind: {}
+    working_dir: /work
+networks:
+  default:
+    name: de-hw7-streaming_default
+volumes:
+  kafka-data:
+    name: de-hw7-streaming_kafka-data
+x-worker:
+  build:
+    args:
+      BASE_IMAGE: de-hw6-iceberg:1
+    context: .
+  environment:
+    KAFKA_BOOTSTRAP: kafka:9092
+  image: de-hw7-streaming:1
+  mem_limit: 768m
+  profiles:
+    - lab
+  volumes:
+    - .:/work
+    - ../iceberg-salary-lakehouse:/app
+  working_dir: /work

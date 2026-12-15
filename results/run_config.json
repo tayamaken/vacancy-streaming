@@ -1,0 +1,15 @@
+{
+  "run_id": "20261215T180522Z",
+  "decision_group": "hw7-decision-20261215T180522Z",
+  "sink_group": "hw7-sink-20261215T180522Z",
+  "table": "streaming.answers_20261215t180522z",
+  "source_table": "silver.vacancies",
+  "source_snapshot_id": 8763153173127757023,
+  "source_rows": 6907,
+  "selected": 150,
+  "regex_delay_seconds": 1.5,
+  "selected_at": "2026-12-15T18:05:22.140+00:00",
+  "source_catalog": "lake",
+  "model": "regex-ru-en-v1",
+  "selection_sha256": "4b7b23a28cc1587c1ecbb498ea18bcd07806c1ddd4e7613e4a87e5fc05ae04f9"
+}

@@ -1,0 +1,6 @@
+confluent-kafka==2.6.1
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+jsonschema==4.25.1
+reportlab==4.4.4
+pypdf==6.1.1

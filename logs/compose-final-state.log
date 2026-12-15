@@ -1,0 +1,5 @@
+NAME                       IMAGE                         COMMAND                  SERVICE    CREATED         STATUS                       PORTS
+de-hw7-decision-first      de-hw7-streaming:1            "python -m streamlab…"   decision   7 minutes ago   Exited (137) 4 minutes ago   
+de-hw7-decision-resumed    de-hw7-streaming:1            "python -m streamlab…"   decision   2 minutes ago   Exited (0) 15 seconds ago    
+de-hw7-sink                de-hw7-streaming:1            "python -m streamlab…"   sink       7 minutes ago   Exited (0) 15 seconds ago    
+de-hw7-streaming-kafka-1   confluentinc/cp-kafka:7.6.1   "/etc/confluent/dock…"   kafka      8 minutes ago   Up 8 minutes (healthy)       9092/tcp

@@ -1,0 +1,3 @@
+{"at": "2026-12-15T18:06:12.030+00:00", "event": "metrics", "vacancies": {"end_offset": 150, "committed_offset": 4, "lag": 146}, "answers": {"end_offset": 4, "committed_offset": 2, "lag": 2}, "iceberg_rows": 2, "end_to_end_backlog": 148}
+ Container de-hw7-streaming-tools-run-3dd926dd97de Creating 
+ Container de-hw7-streaming-tools-run-3dd926dd97de Created 

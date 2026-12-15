@@ -1,0 +1,47 @@
+﻿annotated-types==0.8.0
+attrs==26.1.0
+cachetools==6.2.6
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+confluent-kafka==2.6.1
+fsspec==2026.9.0
+idna==3.21
+iniconfig==2.3.1
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+markdown-it-py==4.3.0
+mdurl==0.1.2
+mmh3==5.3.2
+numpy @ file:///opt/vendor/numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=fd83c01228a688733f1ded5201c678f0c53ecc1006ffbc404db9f7a899ac6249
+packaging==26.4
+pandas @ file:///opt/vendor/pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl#sha256=b3d11d2fda7eb164ef27ffc14b4fcab16a80e1ce67e9f57e19ec0afaf715ba89
+pillow==13.0.0
+pluggy==1.7.0
+py4j==0.10.9.7
+pyarrow @ file:///opt/vendor/pyarrow-21.0.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=b7ae0bbdc8c6674259b25bef5d2a1d6af5d39d7200c819cf99e07f7dfef1c51e
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pyiceberg==0.10.0
+pyiceberg-core==0.6.0
+pyparsing==3.3.3
+pypdf==6.1.1
+pyroaring==1.2.0
+pyspark @ file:///opt/vendor/pyspark-3.5.7.tar.gz#sha256=80e36514e0c5c126d35a26adf4f405cd4a69de96a8ea8a3c1e9a65fce2fb4eaa
+pytest==8.4.2
+python-dateutil==4.0.0
+pytz==2026.6
+referencing==0.37.0
+reportlab==4.4.4
+requests==2.34.2
+rich==14.3.4
+rpds-py==2026.9.1
+sortedcontainers==2.4.0
+SQLAlchemy==2.1.10
+strictyaml==1.7.3
+tenacity==9.2.1
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0

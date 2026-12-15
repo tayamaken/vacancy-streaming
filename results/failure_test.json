@@ -1,0 +1,28 @@
+{
+  "checkpoint": {
+    "committed_offset": 75,
+    "processed": 75,
+    "at": "2026-12-15T18:07:58.568+00:00",
+    "partition": 0
+  },
+  "before_kill": {
+    "at": "2026-12-15T18:08:27.300+00:00",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "end_to_end_backlog": 75
+  },
+  "stopped_at": "2026-12-15T18:08:31.419+00:00",
+  "restarted_at": "2026-12-15T18:10:34.961+00:00",
+  "outage_seconds": 123.54700000002049,
+  "first_resumed_offset": 75,
+  "resumed_at_committed_offset": true
+}

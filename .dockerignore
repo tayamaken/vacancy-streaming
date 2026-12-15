@@ -1,0 +1,7 @@
+.git/
+.runtime/
+tmp/
+output/
+logs/
+data/
+results/

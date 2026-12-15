@@ -1,0 +1,12 @@
+Observed at the end of the first host run, after verification.json, failure_test.json,
+timing.json, kafka.log and compose-final-state.log had all been saved successfully:
+
+scripts/run_lab.py, final print statement:
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192'
+Windows host stdout encoding: cp1251.
+
+Cause: the final success message contained a Unicode right arrow.
+Fix: changed the message to ASCII "->".
+This affected only the final console message and the driver's exit status, not the
+Kafka experiment, saved offsets, Iceberg commits or exported verification results.
+The completed experiment was preserved instead of generating another run.

@@ -1,0 +1,20 @@
+{"at": "2026-12-15T18:12:43.624+00:00", "event": "sink_started", "group": "hw7-replay-20261215T180522Z", "table": "streaming.answers_20261215t180522z"}
+{"at": "2026-12-15T18:12:43.945+00:00", "event": "sink_committed", "received": 10, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 10}
+{"at": "2026-12-15T18:12:44.132+00:00", "event": "sink_committed", "received": 20, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 20}
+{"at": "2026-12-15T18:12:44.316+00:00", "event": "sink_committed", "received": 30, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 30}
+{"at": "2026-12-15T18:12:44.617+00:00", "event": "sink_committed", "received": 40, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 40}
+{"at": "2026-12-15T18:12:44.867+00:00", "event": "sink_committed", "received": 50, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 50}
+{"at": "2026-12-15T18:12:45.073+00:00", "event": "sink_committed", "received": 60, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 60}
+{"at": "2026-12-15T18:12:45.214+00:00", "event": "sink_committed", "received": 70, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 70}
+{"at": "2026-12-15T18:12:45.467+00:00", "event": "sink_committed", "received": 80, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 80}
+{"at": "2026-12-15T18:12:45.609+00:00", "event": "sink_committed", "received": 90, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 90}
+{"at": "2026-12-15T18:12:45.748+00:00", "event": "sink_committed", "received": 100, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 100}
+{"at": "2026-12-15T18:12:45.956+00:00", "event": "sink_committed", "received": 110, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 110}
+{"at": "2026-12-15T18:12:46.254+00:00", "event": "sink_committed", "received": 120, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 120}
+{"at": "2026-12-15T18:12:46.533+00:00", "event": "sink_committed", "received": 130, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 130}
+{"at": "2026-12-15T18:12:46.774+00:00", "event": "sink_committed", "received": 140, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 140}
+{"at": "2026-12-15T18:12:47.115+00:00", "event": "sink_committed", "received": 150, "inserted_total": 0, "inserted": 0, "duplicates": 10, "next_offset": 150}
+{"at": "2026-12-15T18:12:47.121+00:00", "event": "sink_finished", "received": 150, "inserted": 0, "duplicates": 150}
+time="2026-12-15T21:12:40+03:00" level=warning msg="Found orphan containers (de-hw7-decision-resumed, de-hw7-decision-first, de-hw7-sink) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container de-hw7-streaming-tools-run-8d253ba635d1 Creating 
+ Container de-hw7-streaming-tools-run-8d253ba635d1 Created 

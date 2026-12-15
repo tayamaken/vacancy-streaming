@@ -1,0 +1,4 @@
+30ddc1e8b50759949a6e34195e2baa59fe2e02426e46d4a99ddbf3c4e43817b8
+time="2026-12-15T21:10:35+03:00" level=warning msg="Found orphan containers (de-hw7-decision-first) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container de-hw7-decision-resumed Creating 
+ Container de-hw7-decision-resumed Created 

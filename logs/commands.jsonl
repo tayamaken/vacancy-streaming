@@ -1,0 +1,44 @@
+{"at": "2026-12-15T18:04:02.272+00:00", "command": ["docker", "compose", "--profile", "lab", "config"], "returncode": 0}
+{"at": "2026-12-15T18:04:23.025+00:00", "command": ["docker", "compose", "--profile", "lab", "build", "tools"], "returncode": 0}
+{"at": "2026-12-15T18:04:25.008+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "unittest", "discover", "-s", "tests", "-v"], "returncode": 0}
+{"at": "2026-12-15T18:04:50.742+00:00", "command": ["docker", "compose", "--profile", "lab", "up", "-d", "--wait", "kafka"], "returncode": 0}
+{"at": "2026-12-15T18:04:55.362+00:00", "command": ["docker", "compose", "--profile", "lab", "exec", "-T", "kafka", "kafka-topics", "--bootstrap-server", "kafka:9092", "--create", "--topic", "vacancies", "--partitions", "1", "--replication-factor", "1", "--config", "retention.ms=604800000"], "returncode": 0}
+{"at": "2026-12-15T18:05:05.572+00:00", "command": ["docker", "compose", "--profile", "lab", "exec", "-T", "kafka", "kafka-topics", "--bootstrap-server", "kafka:9092", "--create", "--topic", "answers", "--partitions", "1", "--replication-factor", "1", "--config", "retention.ms=604800000"], "returncode": 0}
+{"at": "2026-12-15T18:05:11.544+00:00", "command": ["docker", "compose", "--profile", "lab", "exec", "-T", "kafka", "kafka-topics", "--bootstrap-server", "kafka:9092", "--describe"], "returncode": 0}
+{"at": "2026-12-15T18:05:25.413+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "prepare"], "returncode": 0}
+{"at": "2026-12-15T18:05:27.043+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "-d", "--no-deps", "--name", "de-hw7-sink", "sink"], "returncode": 0}
+{"at": "2026-12-15T18:05:28.534+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "-d", "--no-deps", "--name", "de-hw7-decision-first", "decision", "-m", "streamlab.app", "decision", "--checkpoint-after", "75"], "returncode": 0}
+{"at": "2026-12-15T18:06:03.419+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "producer"], "returncode": 0}
+{"at": "2026-12-15T18:06:13.287+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:07:08.488+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:07:32.168+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:07:47.438+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:08:21.127+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:08:28.226+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:08:30.899+00:00", "command": ["docker", "compose", "--profile", "lab", "exec", "-T", "kafka", "kafka-consumer-groups", "--bootstrap-server", "kafka:9092", "--describe", "--group", "hw7-decision-20261215T180522Z"], "returncode": 0}
+{"at": "2026-12-15T18:08:31.419+00:00", "command": ["docker", "kill", "--signal", "KILL", "de-hw7-decision-first"], "returncode": 0}
+{"at": "2026-12-15T18:08:31.618+00:00", "command": ["docker", "inspect", "--format", "{{json .State}}", "de-hw7-decision-first"], "returncode": 0}
+{"at": "2026-12-15T18:08:31.806+00:00", "command": ["docker", "logs", "de-hw7-decision-first"], "returncode": 0}
+{"at": "2026-12-15T18:08:56.696+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:09:22.401+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:09:46.559+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:10:22.933+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:10:34.959+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:10:36.189+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "-d", "--no-deps", "--name", "de-hw7-decision-resumed", "decision"], "returncode": 0}
+{"at": "2026-12-15T18:10:41.349+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:10:56.605+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:11:10.200+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:11:23.454+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:11:37.180+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:11:52.925+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:12:06.926+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:12:20.959+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:12:35.917+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "metrics"], "returncode": 0}
+{"at": "2026-12-15T18:12:37.690+00:00", "command": ["docker", "stop", "-t", "20", "de-hw7-decision-resumed", "de-hw7-sink"], "returncode": 0}
+{"at": "2026-12-15T18:12:37.798+00:00", "command": ["docker", "logs", "de-hw7-decision-resumed"], "returncode": 0}
+{"at": "2026-12-15T18:12:37.901+00:00", "command": ["docker", "logs", "de-hw7-sink"], "returncode": 0}
+{"at": "2026-12-15T18:12:40.719+00:00", "command": ["docker", "compose", "--profile", "lab", "exec", "-T", "kafka", "kafka-consumer-groups", "--bootstrap-server", "kafka:9092", "--describe", "--group", "hw7-decision-20261215T180522Z"], "returncode": 0}
+{"at": "2026-12-15T18:12:47.846+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "sink", "--group", "hw7-replay-20261215T180522Z", "--max-messages", "150"], "returncode": 0}
+{"at": "2026-12-15T18:12:52.549+00:00", "command": ["docker", "compose", "--profile", "lab", "run", "--rm", "--no-deps", "tools", "-m", "streamlab.app", "verify"], "returncode": 0}
+{"at": "2026-12-15T18:12:52.806+00:00", "command": ["docker", "compose", "--profile", "lab", "logs", "--no-color", "kafka"], "returncode": 0}
+{"at": "2026-12-15T18:12:53.039+00:00", "command": ["docker", "compose", "--profile", "lab", "ps", "-a"], "returncode": 0}

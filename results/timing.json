@@ -1,0 +1,8 @@
+{
+  "started_at": "2026-12-15T18:05:28.535+00:00",
+  "finished_at": "2026-12-15T18:12:35.918+00:00",
+  "elapsed_seconds": 427.375,
+  "outage_seconds": 123.54700000002049,
+  "vacancies_per_minute_wall": 21.058789119625622,
+  "vacancies_per_minute_excluding_outage": 29.622022986691835
+}

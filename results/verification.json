@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "checks": {
+    "selection_matches_silver": true,
+    "selection_hash_matches": true,
+    "minimum_150": true,
+    "count_matches": true,
+    "no_missing": true,
+    "no_unexpected": true,
+    "no_duplicates": true,
+    "matching_columns": true,
+    "valid_answer_schemas": true,
+    "decision_lag_zero": true,
+    "sink_lag_zero": true,
+    "source_snapshot_unchanged": true
+  },
+  "rows": 150,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": {},
+  "final_metrics": {
+    "at": "2026-12-15T18:12:51.787+00:00",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 150,
+      "lag": 0
+    },
+    "answers": {
+      "end_offset": 150,
+      "committed_offset": 150,
+      "lag": 0
+    },
+    "iceberg_rows": 150,
+    "end_to_end_backlog": 0
+  },
+  "grade_counts": {
+    "lead": 33,
+    "unknown": 49,
+    "senior": 32,
+    "junior": 14,
+    "middle": 22
+  },
+  "work_format_counts": {
+    "гибрид": 49,
+    "удалённо": 63,
+    "не указано": 23,
+    "офис": 15
+  },
+  "table": "streaming.answers_20261215t180522z",
+  "snapshot_id": 6280628493776435279
+}

@@ -1,0 +1,17 @@
+ Network de-hw7-streaming_default Creating 
+ Network de-hw7-streaming_default Creating 
+ Network de-hw7-streaming_default Created 
+ Network de-hw7-streaming_default Created 
+ Container de-hw7-streaming-tools-run-dc6779566f93 Creating 
+ Container de-hw7-streaming-tools-run-dc6779566f93 Created 
+test_formats_and_negation (test_core.DecisionTests.test_formats_and_negation) ... ok
+test_title_precedes_mentions_of_senior_colleagues (test_core.DecisionTests.test_title_precedes_mentions_of_senior_colleagues) ... ok
+test_titles_synonyms_and_inflections (test_core.DecisionTests.test_titles_synonyms_and_inflections) ... ok
+test_replay_after_iceberg_commit_before_kafka_commit (test_core.RecoveryTests.test_replay_after_iceberg_commit_before_kafka_commit) ... ok
+test_insufficient_data_is_not_fabricated (test_core.SelectionTests.test_insufficient_data_is_not_fabricated) ... ok
+test_numeric_ties_exact_dedup_before_limit (test_core.SelectionTests.test_numeric_ties_exact_dedup_before_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK

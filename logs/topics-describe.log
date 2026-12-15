@@ -1,0 +1,4 @@
+Topic: answers	TopicId: jvPpEHwNRL-JxPWN83jAJA	PartitionCount: 1	ReplicationFactor: 1	Configs: retention.ms=604800000
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1
+Topic: vacancies	TopicId: IAxMCYGjR1CF_PVhLeDnlg	PartitionCount: 1	ReplicationFactor: 1	Configs: retention.ms=604800000
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1

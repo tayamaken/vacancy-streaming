@@ -1,0 +1,4 @@
+{"at": "2026-12-15T18:10:34.344+00:00", "event": "metrics", "vacancies": {"end_offset": 150, "committed_offset": 75, "lag": 75}, "answers": {"end_offset": 75, "committed_offset": 75, "lag": 0}, "iceberg_rows": 75, "end_to_end_backlog": 75}
+time="2026-12-15T21:10:31+03:00" level=warning msg="Found orphan containers (de-hw7-decision-first) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container de-hw7-streaming-tools-run-08647702b995 Creating 
+ Container de-hw7-streaming-tools-run-08647702b995 Created 

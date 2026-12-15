@@ -1,0 +1,11 @@
+{
+  "decision_logged_answers": 150,
+  "decision_work_seconds": 229.265,
+  "decision_vacancies_per_minute": 39.255882930233575,
+  "peak_sampled_decision_lag": 146,
+  "peak_sampled_end_to_end_backlog": 148,
+  "replay_received": 150,
+  "replay_inserted": 0,
+  "replay_duplicates": 150,
+  "sample_count": 20
+}

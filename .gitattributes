@@ -1,0 +1,2 @@
+# Preserve exact bytes of measured artifacts and their SHA-256 across checkouts.
+* -text whitespace=cr-at-eol

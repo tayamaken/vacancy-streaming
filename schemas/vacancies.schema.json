@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vacancies",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "properties": {
+    "vacancy_id": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string", "minLength": 1},
+    "sent_at": {"type": "string", "format": "date-time"}
+  }
+}
